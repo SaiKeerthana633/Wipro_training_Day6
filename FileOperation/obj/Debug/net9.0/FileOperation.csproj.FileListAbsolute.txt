@@ -1,0 +1,14 @@
+C:\Wipro\wiproTraining\Day6\FileOperation\bin\Debug\net9.0\FileOperation.exe
+C:\Wipro\wiproTraining\Day6\FileOperation\bin\Debug\net9.0\FileOperation.deps.json
+C:\Wipro\wiproTraining\Day6\FileOperation\bin\Debug\net9.0\FileOperation.runtimeconfig.json
+C:\Wipro\wiproTraining\Day6\FileOperation\bin\Debug\net9.0\FileOperation.dll
+C:\Wipro\wiproTraining\Day6\FileOperation\bin\Debug\net9.0\FileOperation.pdb
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.AssemblyInfoInputs.cache
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.AssemblyInfo.cs
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.csproj.CoreCompileInputs.cache
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.dll
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\refint\FileOperation.dll
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.pdb
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\FileOperation.genruntimeconfig.cache
+C:\Wipro\wiproTraining\Day6\FileOperation\obj\Debug\net9.0\ref\FileOperation.dll

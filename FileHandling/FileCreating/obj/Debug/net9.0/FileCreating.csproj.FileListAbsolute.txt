@@ -1,0 +1,14 @@
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\bin\Debug\net9.0\FileCreating.exe
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\bin\Debug\net9.0\FileCreating.deps.json
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\bin\Debug\net9.0\FileCreating.runtimeconfig.json
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\bin\Debug\net9.0\FileCreating.dll
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\bin\Debug\net9.0\FileCreating.pdb
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.GeneratedMSBuildEditorConfig.editorconfig
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.AssemblyInfoInputs.cache
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.AssemblyInfo.cs
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.csproj.CoreCompileInputs.cache
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.dll
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\refint\FileCreating.dll
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.pdb
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\FileCreating.genruntimeconfig.cache
+C:\Wipro\wiproTraining\Day6\FileHandling\FileCreating\obj\Debug\net9.0\ref\FileCreating.dll

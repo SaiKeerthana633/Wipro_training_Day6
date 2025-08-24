@@ -1,0 +1,14 @@
+C:\Wipro\wiproTraining\Day6\AgeException\bin\Debug\net9.0\AgeException.exe
+C:\Wipro\wiproTraining\Day6\AgeException\bin\Debug\net9.0\AgeException.deps.json
+C:\Wipro\wiproTraining\Day6\AgeException\bin\Debug\net9.0\AgeException.runtimeconfig.json
+C:\Wipro\wiproTraining\Day6\AgeException\bin\Debug\net9.0\AgeException.dll
+C:\Wipro\wiproTraining\Day6\AgeException\bin\Debug\net9.0\AgeException.pdb
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.GeneratedMSBuildEditorConfig.editorconfig
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.AssemblyInfoInputs.cache
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.AssemblyInfo.cs
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.csproj.CoreCompileInputs.cache
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.dll
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\refint\AgeException.dll
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.pdb
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\AgeException.genruntimeconfig.cache
+C:\Wipro\wiproTraining\Day6\AgeException\obj\Debug\net9.0\ref\AgeException.dll

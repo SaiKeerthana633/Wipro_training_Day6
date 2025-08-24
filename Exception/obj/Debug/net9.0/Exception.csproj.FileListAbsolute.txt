@@ -1,0 +1,14 @@
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.GeneratedMSBuildEditorConfig.editorconfig
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.AssemblyInfoInputs.cache
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.AssemblyInfo.cs
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.csproj.CoreCompileInputs.cache
+C:\Wipro\wiproTraining\Day6\Exception\bin\Debug\net9.0\Exception.exe
+C:\Wipro\wiproTraining\Day6\Exception\bin\Debug\net9.0\Exception.deps.json
+C:\Wipro\wiproTraining\Day6\Exception\bin\Debug\net9.0\Exception.runtimeconfig.json
+C:\Wipro\wiproTraining\Day6\Exception\bin\Debug\net9.0\Exception.dll
+C:\Wipro\wiproTraining\Day6\Exception\bin\Debug\net9.0\Exception.pdb
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.dll
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\refint\Exception.dll
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.pdb
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\Exception.genruntimeconfig.cache
+C:\Wipro\wiproTraining\Day6\Exception\obj\Debug\net9.0\ref\Exception.dll
